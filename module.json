@@ -1,0 +1,40 @@
+
+{
+  "id": "soulbound-es",
+  "title": "Soulbound - Traducción al Español",
+  "description": "Módulo que agrega soporte para español en el sistema base Soulbound.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "15"
+  },
+  "authors": [
+    {
+      "name": "GusRPG"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json",
+      "system": "age-of-sigmar-soulbound"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "age-of-sigmar-soulbound",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.2.0",
+          "verified": "6.2.0"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/GusRPG/soulbound-es",
+  "manifest": "https://raw.githubusercontent.com/GusRPG/soulbound-es/main/module.json",
+  "download": "https://github.com/GusRPG/soulbound-es/archive/refs/heads/main.zip"
+}
