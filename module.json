@@ -3,7 +3,7 @@
   "id": "soulbound-es",
   "title": "Soulbound - Traducción al Español",
   "description": "Módulo que agrega soporte para español en el sistema base Soulbound.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "13",
     "verified": "14",
